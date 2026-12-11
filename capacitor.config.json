@@ -1,0 +1,17 @@
+{
+  "appId": "com.utl.workers",
+  "appName": "UTL اتحاد العاملين",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "server": {
+    "cleartext": false,
+    "allowNavigation": [
+      "tdjs55307-ux.github.io"
+    ]
+  },
+  "android": {
+    "allowMixedContent": false,
+    "appendUserAgent": "UTLApp",
+    "webContentsDebuggingEnabled": false
+  }
+}
