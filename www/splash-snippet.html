@@ -1,0 +1,11 @@
+<!-- ضع هذا داخل <head> في index.html (مستودع الموقع UTL)، قبل أي سكربت آخر -->
+<!-- الخيار 1 (موصى به): السبلاش يظهر داخل التطبيق فقط، مرة واحدة عند الفتح -->
+<script>
+if (/UTLApp/.test(navigator.userAgent)) {
+  document.write('<script src="splash.js" data-once="1"><\/script>');
+}
+</script>
+
+<!-- الخيار 2: يظهر في التطبيق والمتصفح معاً (استخدم واحداً فقط من الخيارين)
+<script src="splash.js" data-once="1"></script>
+-->
