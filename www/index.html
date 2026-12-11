@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UTL اتحاد العاملين</title>
+<style>html,body{margin:0;background:#000;min-height:100vh}</style>
+<script>
+  var SITE = 'https://tdjs55307-ux.github.io/UTL/';
+  var TARGET = navigator.onLine ? SITE : 'error.html';
+  window.UTL_SPLASH = { redirect: TARGET, path: 'logo/' };
+  // احتياط: إن تعذّر السبلاش لأي سبب ينتقل بعد 12 ثانية
+  setTimeout(function () { location.replace(TARGET); }, 12000);
+</script>
+<script src="splash.js"></script>
+</head>
+<body></body>
+</html>
